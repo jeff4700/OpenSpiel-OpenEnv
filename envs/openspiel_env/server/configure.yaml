@@ -1,0 +1,11 @@
+# OpenSpiel Environment Configuration
+# This file configures the game, agent, and opponent settings
+
+# Game to run (e.g., "catch", "tic_tac_toe", "kuhn_poker")
+OPENSPIEL_GAME: "catch"
+
+# Which player the agent controls (0 or 1)
+OPENSPIEL_AGENT_PLAYER: 0
+
+# Opponent policy type (e.g., "random", "first", "last")
+OPENSPIEL_OPPONENT_POLICY: "random"
